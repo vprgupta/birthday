@@ -1,0 +1,6 @@
+{
+  "name": "ConfettiBox",
+  "description": "Interactive birthday wishing animation studio with opening gift box, party crackers, custom photo or video cards, music-box sound, and downloadable video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
